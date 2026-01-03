@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jazzy Jean Olvina</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+:root {
+  --pink: #f4a6c8;
+  --dark-pink: #b44b78;
+  --light-pink: #fde6ef;
+  --bg: #ffffff;
+  --text: #444;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Montserrat", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.glow {
+  text-shadow: 0 0 6px rgba(244,166,200,0.7);
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 90px;
+  height: 100vh;
+  background: var(--light-pink);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 20px;
+}
+
+nav a {
+  color: var(--dark-pink);
+  text-decoration: none;
+  margin: 20px 0;
+  font-size: 12px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  transform: scale(1.05);
+}
+
+main {
+  margin-left: 90px;
+  padding: 40px;
+}
+
+header {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+header h1 {
+  font-size: 3rem;
+}
+
+.tagline {
+  font-weight: 600;
+  color: var(--dark-pink);
+  margin-top: 10px;
+}
+
+.intro {
+  max-width: 500px;
+  margin: 20px auto;
+  font-size: 15px;
+  color: #666;
+}
+
+.profile-pic {
+  width: 170px;
+  height: 170px;
+  margin: 0 auto 25px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f4a6c8, #fde6ef);
+  padding: 6px;
+  box-shadow: 0 10px 25px rgba(244,166,200,0.4);
+}
+
+.profile-pic img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  background: white;
+}
+
+.home-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 25px;
+}
+
+button {
+  background: var(--pink);
+  border: none;
+  color: white;
+  padding: 12px 30px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 25px;
+  transition: 0.3s;
+}
+
+button:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}
+
+button.outline {
+  background: transparent;
+  border: 2px solid var(--pink);
+  color: var(--dark-pink);
+}
+
+section {
+  max-width: 900px;
+  margin: auto;
+  padding: 80px 0;
+}
+
+section h2 {
+  color: var(--dark-pink);
+  border-bottom: 2px solid var(--pink);
+  display: inline-block;
+  padding-bottom: 5px;
+  margin-bottom: 30px;
+}
+
+.about-block {
+  margin: 40px 0;
+}
+
+.about-block h3 {
+  color: var(--dark-pink);
+}
+
+.about-block p {
+  color: #555;
+  font-size: 15px;
+}
+
+.skills-header {
+  margin: 50px 0 25px;
+}
+
+.skills-header h3 {
+  color: var(--dark-pink);
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.skills-header span {
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: var(--pink);
+  border-radius: 10px;
+}
+
+
+.skill {
+  margin-bottom: 20px;
+}
+
+.bar {
+  background: #f1f1f1;
+  height: 10px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.bar span {
+  display: block;
+  height: 100%;
+  background: var(--pink);
+  animation: load 1.5s ease;
+}
+
+@keyframes load {
+  from { width: 0; }
+}
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 25px;
+}
+
+.photo-grid figure {
+  background: white;
+  padding: 12px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transform: rotate(-1deg);
+  transition: 0.3s;
+}
+
+.photo-grid figure:hover {
+  transform: rotate(0) scale(1.03);
+}
+
+.photo-grid img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.photo-grid figcaption {
+  text-align: center;
+  font-size: 12px;
+  margin-top: 8px;
+  color: #777;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid var(--pink);
+  border-radius: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 40px;
+  color: #777;
+}
+
+footer i {
+  margin: 0 10px;
+  color: var(--dark-pink);
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+footer i:hover {
+  color: var(--pink);
+}
+
+@media (max-width: 600px) {
+  nav {
+    flex-direction: row;
+    width: 100%;
+    height: auto;
+    bottom: 0;
+    top: auto;
+  }
+
+  main {
+    margin: 0;
+    padding-bottom: 120px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="#"><i class="fa fa-house"></i><br>Home</a>
+  <a href="#about"><i class="fa fa-user"></i><br>About</a>
+  <a href="#photos"><i class="fa fa-image"></i><br>Projects</a>
+  <a href="#contact"><i class="fa fa-envelope"></i><br>Contact</a>
+</nav>
+
+<main>
+
+<header>
+  <div class="profile-pic">
+    <img src="profile.jpg" alt="My Photo">
+  </div>
+
+  <h1 class="glow">Jazzy Jean Olvina</h1>
+  <p class="tagline">Programmer • Multimedia Designer • Creative Thinker</p>
+  <p class="intro">
+    I create visually engaging and functional digital experiences through code and design.
+  </p>
+
+  <div class="home-buttons">
+    <a href="#photos"><button>View My Projects</button></a>
+    <a href="#contact"><button class="outline">Contact Me</button></a>
+  </div>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>My name is Jazzy Jean Olvina. I do digital designs and sometimes create digital art.</p>
+
+  <div class="about-block">
+    <h3>Background</h3>
+    <p>My interest in design started when I joined friends who made fictional character designs.</p>
+  </div>
+
+  <div class="about-block">
+    <h3>What I Do</h3>
+    <p>Web development, multimedia design, and creative projects.</p>
+  </div>
+
+  <div class="about-block">
+    <h3>Goals & Vision</h3>
+    <p>To learn more, build meaningful projects, and gain experience.</p>
+  </div>
+  
+  <div class="skills-header">
+  <h3>Programming Skills</h3>
+  <span></span>
+</div>
+
+  <div class="skill">HTML<div class="bar"><span style="width:70%"></span></div></div>
+  <div class="skill">CSS<div class="bar"><span style="width:85%"></span></div></div>
+  <div class="skill">JavaScript<div class="bar"><span style="width:80%"></span></div></div>
+
+  <br>
+  <button>Download Resume</button>
+</section>
+
+<section id="photos">
+  <h2>My Projects</h2>
+
+  <div class="photo-grid">
+    <figure><img src="img1.jpg"><figcaption>Mini Game</figcaption></figure>
+    <figure><img src="img2.jpg"><figcaption>Digital Diary</figcaption></figure>
+    <figure><img src="img3.jpg"><figcaption>Login / Signup Page</figcaption></figure>
+    <figure><img src="img4.jpg"><figcaption>Widgets</figcaption></figure>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <form>
+    <input type="text" placeholder="Name">
+    <input type="email" placeholder="Email">
+    <textarea rows="4" placeholder="Message"></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <i class="fab fa-facebook"></i>
+  <i class="fab fa-instagram"></i>
+  <i class="fab fa-twitter"></i>
+  <p>© 2026 Developer Portfolio</p>
+</footer>
+
+</main>
+</body>
+</html>
